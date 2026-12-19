@@ -1,0 +1,10 @@
+com\clientportal\servlet\AuthenticationFilter.class
+com\clientportal\servlet\RegisterServlet.class
+com\clientportal\servlet\DocumentServlet.class
+com\clientportal\DatabaseConnection.class
+com\clientportal\TestConnection.class
+com\clientportal\servlet\SessionUtil.class
+com\clientportal\servlet\LogoutServlet.class
+com\clientportal\servlet\PortalApiServlet.class
+com\clientportal\servlet\LoginServlet.class
+com\clientportal\servlet\TestServlet.class

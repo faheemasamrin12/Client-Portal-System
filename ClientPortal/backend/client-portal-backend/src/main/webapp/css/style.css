@@ -1,0 +1,139 @@
+:root {
+    --primary: #0EA5E9;
+    --white: #FFFFFF;
+    --background: #F4F9FD;
+}
+
+body {
+    background-color: var(--background);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: var(--primary);
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #F4F9FD;
+}
+
+.login-card {
+    background: #FFFFFF;
+    padding: 35px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.login-card h2 {
+    color: #0EA5E9;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-card p {
+    text-align: center;
+    color: #64748B;
+}
+
+.login-card .btn-primary {
+    background-color: #0EA5E9;
+    border: none;
+    padding: 11px;
+}
+
+/* Dashboard */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background-color: #FFFFFF;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.05);
+}
+
+.sidebar h4 {
+    color: #0EA5E9;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    text-decoration: none;
+    color: #475569;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+.sidebar a:hover {
+    background-color: #E0F2FE;
+    color: #0EA5E9;
+}
+
+.main-content {
+    background-color: #F4F9FD;
+    min-height: 100vh;
+}
+
+.dashboard-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.dashboard-card h2 {
+    color: #0EA5E9;
+}
+
+:root[data-theme="dark"] {
+    --background: #0F172A;
+    --white: #1E293B;
+}
+
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] .main-content,
+:root[data-theme="dark"] .sidebar,
+:root[data-theme="dark"] .navbar,
+:root[data-theme="dark"] .login-card,
+:root[data-theme="dark"] .dashboard-card {
+    background-color: var(--background) !important;
+    color: #E2E8F0;
+}
+
+:root[data-theme="dark"] .navbar,
+:root[data-theme="dark"] .sidebar,
+:root[data-theme="dark"] .login-card,
+:root[data-theme="dark"] .dashboard-card {
+    border: 1px solid #334155;
+}
+
+:root[data-theme="dark"] .sidebar a,
+:root[data-theme="dark"] .text-muted {
+    color: #CBD5E1 !important;
+}
+
+@media (max-width: 768px) {
+    body > .d-flex {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100% !important;
+        min-height: auto !important;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        margin-right: 4px;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+}
